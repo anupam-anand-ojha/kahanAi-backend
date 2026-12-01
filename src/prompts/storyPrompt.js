@@ -19,8 +19,6 @@ Requirements:
 - End with a meaningful, satisfying conclusion.
 - Avoid clichés and unnecessary repetition.
 - Write entirely in the requested language.
-
-
 Return only the story title and complete story.
 `;
 };
