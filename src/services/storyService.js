@@ -10,7 +10,6 @@ const generateStory = async (prompt) => {
     model: "gemini-3.5-flash-lite",
     contents: prompt,
     config: {
-      temperature: 0.9,
       maxOutputTokens: 3000,
     },
   });
