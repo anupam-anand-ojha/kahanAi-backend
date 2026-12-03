@@ -15,7 +15,6 @@ const generateStory = async (prompt) => {
     },
   });
 
-  
   if (!response.text) {
     throw new Error("Gemini returned an empty story");
   }
