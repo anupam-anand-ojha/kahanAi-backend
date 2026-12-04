@@ -16,6 +16,7 @@ Length rules (strict):
 - Use at most 2 to 3 characters.
 - Focus on ONE single moment or conflict. No subplots.
 
+
 Story rules:
 - Start with a strong one-line hook.
 - Keep dialogue natural and minimal.
