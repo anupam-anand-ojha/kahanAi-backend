@@ -10,8 +10,8 @@ app.use(
     origin: [
       "http://localhost:5174",
       "https://kahanai.vercel.app",
-      "kahanai-git-main-anupam-anand-ojhas-projects-0dac4885.vercel.app",
-      "kahan-qy1idgqac-anupam-anand-ojhas-projects-0dac4885.vercel.app",
+      "https://kahanai-git-main-anupam-anand-ojhas-projects-0dac4885.vercel.app",
+      "https://kahan-qy1idgqac-anupam-anand-ojhas-projects-0dac4885.vercel.app",
       
     ],
   })
